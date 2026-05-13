@@ -163,7 +163,7 @@
             btnTicket.style.color = "white";
             btnWrapper.style.borderColor = "#112646";
 
-            let url  ="{{ route('schedules.show_seats', ['scheduleId' => ':schedule', 'hourId' => ':hour']) }}"
+            let url  ="{{ route('schedules.show_seats', ['schedulesId' => ':schedule', 'hourId' => ':hour']) }}"
             .replace(':schedule', scheduleId)
             .replace(':hour', hourId);
             btnTicket.href = url;

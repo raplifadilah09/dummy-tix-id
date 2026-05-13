@@ -1,4 +1,7 @@
 @extends('templates.app')
+@php
+    $soldSeatFormat = $soldSeatFormat ?? [];
+@endphp
 
 @section('content')
     <div class="container card my-5 p-4" style="margin-bottom: 20% !important;">
